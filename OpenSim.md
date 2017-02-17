@@ -28,8 +28,8 @@ Base url for all calls is ```https://crowdai.org/api```
 | Endpoint  | Verb  | Url Params  | Return  | Purpose  |
 |---|---|---|---|---|
 | /api_opensim_grading/:dev_api_key  | GET  | :challenge_id           | | Verify Developer API key is valid  |  
-| /api/opensim_gradings              | POST  | dev_api_key  | :challenge_id <br/> :grading_status <br/> :score | Submit the grade |
-| /api/opensim_gradings/:dev_api_key  | PATCH | tbd         | | Upload GIF to submission  | 
+| /api/opensim_gradings              | POST  | :dev_api_key, :challenge_id <br/> :grading_status <br/> :score  | :submission_id | Submit the grade |
+| /api/opensim_gradings/:dev_api_key  | PATCH | :submission_id         |  | Upload GIF to submission  | 
 
 
 ## Example API Calls
