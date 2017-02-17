@@ -23,12 +23,12 @@ The developers may find their API keys on their profile page, and may also recyc
 
 ## API Endpoints
 
-Base url for all is https://crowdai.org/api
+Base url for all calls is ```https://crowdai.org/api```
 
 | Endpoint  | Verb  | Url Params  | Return  | Purpose  |
 |---|---|---|---|---|
-| /api_opensim_grading/:dev_api_key  | GET  | tbd           | | Verify Developer API key is valid  |  
-| /api/opensim_gradings              | POST  | dev_api_key  | submission_id  | Create submission |
+| /api_opensim_grading/:dev_api_key  | GET  | :challenge_id           | | Verify Developer API key is valid  |  
+| /api/opensim_gradings              | POST  | dev_api_key  | :challenge_id <br/> :grading_status <br/> :score | Submit the grade |
 | /api/opensim_gradings/:dev_api_key  | PATCH | tbd         | | Upload GIF to submission  | 
 
 
@@ -39,9 +39,19 @@ Base url for all is https://crowdai.org/api
 
 **GET /api_opensim_grading/:dev_api_key**
 
+```bash
 curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X GET "https://www.crowdai.org/api_opensim_grading/[DEV_API_KEY]" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
-
+```
 
 ### Submit the grade
 
-curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X PUT "http://localhost:3000/api/external_graders/a1f15d785c7e0ed1aaa0504df408399d?challenge_id=4&grading_status=graded&score=0.99" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
+**POST /api/opensim_gradings**
+
+
+```bash
+curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X PUT "https://www.crowdai.org/api_opensim_gradings/[DEV_API_KEY]?challenge_id=4&grading_status=graded&score=0.99" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
+
+### Upload GIF to submission
+
+**PATCH /api/opensim_gradings/:dev_api_key**
+
