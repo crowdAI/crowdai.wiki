@@ -28,8 +28,8 @@ Base url for all calls is ```https://crowdai.org/api```
 | Endpoint  | Verb  | Url Params  | Return  | Purpose  |
 |---|---|---|---|---|
 | /api_opensim_grading/:dev_api_key  | GET  | :challenge_id           | | Verify Developer API key is valid  |  
-| /api/opensim_gradings              | POST  | :dev_api_key, :challenge_id <br/> :grading_status <br/> :score  | :submission_id | Submit the grade |
-| /api/opensim_gradings/:dev_api_key  | PATCH | :submission_id         |  | Upload GIF to submission  | 
+| /api/opensim_gradings              | POST  | :dev_api_key <br/> :challenge_id <br/> :grading_status <br/> :score  | :submission_id | Submit the grade |
+| /api/opensim_gradings/:dev_api_key  | PATCH | :submission_id  <br/> :s3_key       |  | Upload GIF to submission  | 
 
 
 ## Example API Calls
@@ -49,9 +49,13 @@ curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vn
 
 
 ```bash
-curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X PUT "https://www.crowdai.org/api_opensim_gradings/[DEV_API_KEY]?challenge_id=4&grading_status=graded&score=0.99" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
+curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X POST "https://www.crowdai.org/api_opensim_gradings/[DEV_API_KEY]?challenge_id=4&grading_status=graded&score=0.99" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
+```
 
 ### Upload GIF to submission
 
 **PATCH /api/opensim_gradings/:dev_api_key**
 
+```bash
+curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X PATCH "https://www.crowdai.org/api_opensim_gradings/[DEV_API_KEY]?submission_id=1234&s3_key=[S3_KEY]" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
+```
