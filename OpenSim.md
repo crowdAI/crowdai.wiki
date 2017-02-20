@@ -74,7 +74,7 @@ X-Request-Id: 75b9ab67-e21b-425b-b19a-9190eef23449
 X-Runtime: 2.162171
 Transfer-Encoding: chunked
 
-{"message":"Animated GIF accepted for processing."}%
+{"message":"Animated GIF accepted for processing."}
 ```
 
 ## API Error Return codes
