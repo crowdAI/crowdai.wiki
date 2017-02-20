@@ -59,3 +59,21 @@ curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vn
 ```bash
 curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X PATCH "https://www.crowdai.org/api_opensim_gradings/[DEV_API_KEY]?submission_id=1234&s3_key=[S3_KEY]" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
 ```
+
+## API Error Return codes
+
+If the key cannot be found
+
+```bash
+HTTP/1.1 400 Bad Request
+X-Frame-Options: SAMEORIGIN
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Content-Type: application/json; charset=utf-8
+Cache-Control: no-cache
+X-Request-Id: 14343ec9-9483-4618-9c06-b65cf594da9a
+X-Runtime: 0.324404
+Transfer-Encoding: chunked
+
+{"message":"The specified key does not exist."}
+```
