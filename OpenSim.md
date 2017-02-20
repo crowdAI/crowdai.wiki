@@ -40,7 +40,7 @@ Base url for all calls is ```https://crowdai.org/api```
 **GET /api_opensim_grading/:dev_api_key**
 
 ```bash
-curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X GET "https://www.crowdai.org/api_opensim_grading/[DEV_API_KEY]" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
+curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X GET "https://www.crowdai.org/api/opensim_gradings/[DEV_API_KEY]" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
 ```
 
 ### Submit the grade
