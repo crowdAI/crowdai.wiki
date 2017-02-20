@@ -77,9 +77,7 @@ Transfer-Encoding: chunked
 {"message":"Animated GIF accepted for processing."}
 ```
 
-## API Error Return codes
-
-If the key cannot be found
+**If the key cannot be found**
 
 ```bash
 HTTP/1.1 400 Bad Request
