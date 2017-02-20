@@ -60,6 +60,23 @@ curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vn
 curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vnd.api+json' -X PATCH "https://www.crowdai.org/api_opensim_gradings/[DEV_API_KEY]?submission_id=1234&s3_key=[S3_KEY]" -H 'Authorization: Token token="[ORGANIZER_API_KEY]"'
 ```
 
+**Example Call**
+
+```bash
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Content-Type: application/json; charset=utf-8
+ETag: W/"26fc5d3b6df34dc90bc2a921b6ca840f"
+Cache-Control: max-age=0, private, must-revalidate
+X-Request-Id: 75b9ab67-e21b-425b-b19a-9190eef23449
+X-Runtime: 2.162171
+Transfer-Encoding: chunked
+
+{"message":"Animated GIF accepted for processing."}%
+```
+
 ## API Error Return codes
 
 If the key cannot be found
