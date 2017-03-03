@@ -3,7 +3,9 @@
 
 ### Grading Factor
 
-A grading factor less than 1.0 indicates that only a part of the submitted answer will be graded. This is for both grading performance reasons and to prevent participants from overfitting their submissions. At the end of the challenge the grading factor is manually set to 1.0, at which time all submissions will be re-graded.
+A grading factor less than 1.0 indicates that only a part of the submitted answer will be graded. This is for both grading performance reasons and to prevent participants from overfitting their submissions. 
+
+At the end of the challenge the grading factor is manually set to 1.0, at which time all submissions will be re-graded.
 
 ### Ongoing
 
