@@ -8,7 +8,7 @@ This determines which grading algorithm is applied to the challenge. It may also
 
 For some challenges the submission will be compared to a known answer file. The grading algorithm will be chosen from a list. 
 
-#### Regrade Button
+### Regrade Button
 
 Pressing this button will re-run the grading for all received submissions.  This might be executed if the answer file was changed or the Grading Factor changed.
  
