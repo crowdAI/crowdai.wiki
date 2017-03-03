@@ -11,6 +11,14 @@ At the end of the challenge the grading factor is manually set to 1.0, at which 
 
 If a challenge is marked ongoing, submissions can be made after the end of the challenge. In this case there is a leaderboard with two tabs, with one tab indicating post-challenge submissions.
 
+### Primary and Secondary Scores
+
+A challenge will have one scoring dimensions and optionally a second. This is configured using the scoring configuration fields:
+
+- Primary Score Title
+- Primary Score Order
+- Secondary Score Title
+- 
 
 
 
