@@ -18,7 +18,9 @@ A challenge will have one scoring dimensions and optionally a second. This is co
 - Primary Score Title
 - Primary Score Order
 - Secondary Score Title
-- 
+- Secondary Score Order 
+
+
 
 
 
