@@ -2,7 +2,7 @@
 
 * gem detailed_benchmarks
 * gem memory_profiler
-* gem mini-profiler
+* gem [mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
 * gem ruby-prof
 
 
