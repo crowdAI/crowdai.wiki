@@ -73,6 +73,30 @@ Text from config/puma.rb
  Workers do not work on JRuby or Windows (both of which do not support
  processes).
 
+#### Puma Default Settings
+
+```ruby
+        :min_threads => 0,
+        :max_threads => 16,
+        :log_requests => false,
+        :debug => false,
+        :binds => ["tcp://#{DefaultTCPHost}:#{DefaultTCPPort}"],
+        :workers => 0,
+        :daemon => false,
+        :mode => :http,
+        :worker_timeout => DefaultWorkerTimeout,
+        :worker_boot_timeout => DefaultWorkerTimeout,
+        :worker_shutdown_timeout => DefaultWorkerShutdownTimeout,
+        :remote_address => :socket,
+        :tag => method(:infer_tag),
+        :environment => lambda { ENV['RACK_ENV'] || "development" },
+        :rackup => DefaultRackup,
+        :logger => STDOUT,
+        :persistent_timeout => Const::PERSISTENT_TIMEOUT
+```
+
+https://github.com/puma/puma/blob/master/lib/puma/configuration.rb#L173-L193
+
 ### Code Profiling with ruby-prof 
 
 https://github.com/ruby-prof/ruby-prof
