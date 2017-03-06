@@ -3,6 +3,7 @@
 * gem detailed_benchmarks
 * gem memory_profiler
 * gem mini-profiler
+* gem ruby-prof
 
 
 ### Derailed Benchmarks Gem
@@ -49,6 +50,12 @@ dynos have 2 cores.
 > It's often not possible to have a worker per core, because of memory constraints.
 For example, a medium to large rails app on a Heroku 2x dyno will take up 300-550 megs, which
 alows for only running 1-3 workers.
+
+### Code Profiling with ruby-prof 
+
+https://github.com/ruby-prof/ruby-prof
+
+
 
 Some references
 
