@@ -1,8 +1,8 @@
 ### Available Tools
 
-gem detailed_benchmarks
-gem memory_profiler
-gem mini-profiler
+* gem detailed_benchmarks
+* gem memory_profiler
+* gem mini-profiler
 
 
 ### Derailed Benchmarks Gem
