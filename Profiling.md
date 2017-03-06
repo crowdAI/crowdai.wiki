@@ -1,3 +1,10 @@
+### Available Tools
+
+gem detailed_benchmarks
+gem memory_profiler
+gem mini-profiler
+
+
 ### Derailed Benchmarks Gem
 
 https://github.com/schneems/derailed_benchmarks
