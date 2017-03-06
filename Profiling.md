@@ -62,6 +62,17 @@ dynos have 2 cores.
 For example, a medium to large rails app on a Heroku 2x dyno will take up 300-550 megs, which
 allows for only running 1-3 workers.
 
+##### Puma Workers
+
+
+Text from config/puma.rb
+
+> Specifies the number of `workers` to boot in clustered mode.
+ Workers are forked webserver processes. If using threads and workers together
+ the concurrency of the application would be max `threads` * `workers`.
+ Workers do not work on JRuby or Windows (both of which do not support
+ processes).
+
 ### Code Profiling with ruby-prof 
 
 https://github.com/ruby-prof/ruby-prof
