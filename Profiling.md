@@ -60,7 +60,7 @@ dynos have 2 cores.
 
 > It's often not possible to have a worker per core, because of memory constraints.
 For example, a medium to large rails app on a Heroku 2x dyno will take up 300-550 megs, which
-alows for only running 1-3 workers.
+allows for only running 1-3 workers.
 
 ### Code Profiling with ruby-prof 
 
@@ -68,7 +68,9 @@ https://github.com/ruby-prof/ruby-prof
 
 ### Heroku Dynos
 
-Type | Memory | 
+https://devcenter.heroku.com/articles/dyno-types
+
+The issue with Puma is that for example a 1X Dyno has 512MB of RAM and 8 cores, so depending on the size of the Rails app only 1-2 Puma workers can be run per Dyno, despite the 8 available cores.
 
 
 #### Dyno Cores
