@@ -4,6 +4,17 @@
 * gem memory_profiler
 * gem [mini-profiler](https://github.com/MiniProfiler/rack-mini-profiler)
 * gem ruby-prof
+* gem pghero
+
+### Tool Feature Matrix
+
+|  Tool | Production?  | Method  | Notes  |
+|---|---|---|---|
+| detailed_benchmarks  | No  |   |   |
+| memory_profiler  |   |   |   |
+|  mini-profiler | Yes  |   |   |
+|  ruby-prof |   |   |   |
+|  pghero | Yes  | SQL Query profiler  | Requires postgres superuser access  |
 
 
 ### Derailed Benchmarks Gem
