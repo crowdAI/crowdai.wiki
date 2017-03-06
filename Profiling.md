@@ -66,6 +66,23 @@ alows for only running 1-3 workers.
 
 https://github.com/ruby-prof/ruby-prof
 
+### Heroku Dynos
+
+Type | Memory | 
+
+
+#### Dyno Cores
+
+The number of cores available on a Heroku Dyno is no longer published and subject to change. It is possible to find the current number of cores using ```nproc``` for your configuration.
+
+```
+$ heroku run bash --app crowdai-prd
+Running bash on ⬢ crowdai-prd... up, run.9093 (Standard-1X)
+~ $ nproc
+8
+```
+
+https://devcenter.heroku.com/articles/dyno-types
 
 
 Some references
