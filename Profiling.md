@@ -75,7 +75,7 @@ Type | Memory |
 
 The number of cores available on a Heroku Dyno is no longer published and subject to change. It is possible to find the current number of cores using ```nproc``` for your configuration.
 
-```
+```bash
 $ heroku run bash --app crowdai-prd
 Running bash on ⬢ crowdai-prd... up, run.9093 (Standard-1X)
 ~ $ nproc
