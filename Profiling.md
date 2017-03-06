@@ -10,7 +10,7 @@
 
 |  Tool | Production?  | Method  | Notes  |
 |---|---|---|---|
-| detailed_benchmarks  | No  |   |   |
+| detailed_benchmarks  | No  |   | Requires some setup to use for production-like conditions  |
 | memory_profiler  |   |   |   |
 |  mini-profiler | Yes  |   |   |
 |  ruby-prof |   |   |   |
