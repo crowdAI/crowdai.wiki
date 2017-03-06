@@ -96,3 +96,5 @@ http://julianee.com/rails-sidekiq-and-heroku/
 http://stackoverflow.com/questions/8821864/config-assets-compile-true-in-rails-production-why-not
 
 https://github.com/puma/puma-heroku/issues/4
+
+https://devcenter.heroku.com/articles/scaling.com
