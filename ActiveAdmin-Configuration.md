@@ -27,12 +27,8 @@ Add the ```selectable_column``` field to the index
 
 #### Friendly ID   
 
-crowdAI uses the ```friendly_id``` gem extensively, and this must be defined to ActiveAdmin for those resources in a controller block.
+crowdAI uses the ```friendly_id``` gem extensively, and if this is set up with finders in the model, ActiveAdmin will find it.
 
 ```ruby
-  controller do
-    def find_resource
-      scoped_collection.friendly.find(params[:id])
-    end
-  end
+  friendly_id :challenge, use: [:slugged, :finders]
 ```
