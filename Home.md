@@ -14,6 +14,3 @@
 
 
 
-## System Performance
-
-[[ Profiling ]]
