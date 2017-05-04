@@ -45,21 +45,23 @@ An integer submission ID is returned. This can be used to later PATCH the same s
 
 Required Fields
 
-If submission graded
+If submission graded successfully:
 
 - challenge_client_name
 - grading_status  (graded)
 - score
 - score_secondary (optional)
+- media_large (optional)
+- media_thumbnail (optional)
+- media_content_type (optional)
 
 
-If grading failed
+If grading failed:
+
 - challenge_client_name
 - grading_status  (failed)
 - grading_message (grading error message)
-- media_large
-- media_thumbnail
-- media_content_type
+
 
 
 **POST /api/external_graders**
