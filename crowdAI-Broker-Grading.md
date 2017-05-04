@@ -43,6 +43,25 @@ curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vn
 
 An integer submission ID is returned. This can be used to later PATCH the same submission, eg: to add media.
 
+Required Fields
+
+If submission graded
+
+- challenge_client_name
+- grading_status  (graded)
+- score
+- score_secondary (optional)
+
+
+If grading failed
+- challenge_client_name
+- grading_status  (failed)
+- grading_message (grading error message)
+- media_large
+- media_thumbnail
+- media_content_type
+
+
 **POST /api/external_graders**
 
 
