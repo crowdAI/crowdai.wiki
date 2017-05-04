@@ -2,6 +2,7 @@
 
 [[ Configuring Challenges ]]   
 [[ Grading ]]  
+[[ crowdAI Broker Grading ]]   
 
 ## Rails Development
 
