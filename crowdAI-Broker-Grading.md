@@ -27,16 +27,6 @@ The Organizer API key is passed over https with API call in the header.
 The developers may find their API keys on their profile page, and may also recycle them at any time. As with the organizer, the old keys are immediately invalidated when recycled. The Developer API keys are passed as request parameters.
 
 
-## API Endpoints
-
-Base url for all calls is ```https://crowdai.org/api```
-
-| Endpoint  | Verb  | Url Params  | Return  | Purpose  |
-|---|---|---|---|---|
-| /api/external_graders/:dev_api_key  | GET  | :challenge_id           | | Verify Developer API key is valid  |  
-| /api/external_graders              | POST  | :dev_api_key <br/> :challenge_id <br/> :grading_status <br/> :score  | :submission_id | Submit the grade |
-| /api/external_graders/:dev_api_key  | PATCH | :submission_id  <br/> :s3_key       |  | Upload GIF to submission  | 
-
 
 ## Example API Calls
 
@@ -50,6 +40,8 @@ curl -i -g -H "Accept: application/vnd.api+json" -H 'Content-Type:application/vn
 ```
 
 ### Submit the grade
+
+An integer submission ID is returned. This can be used to later PATCH the same submission, eg: to add media.
 
 **POST /api/external_graders**
 
