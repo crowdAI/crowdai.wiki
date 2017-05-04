@@ -48,9 +48,10 @@ Required Fields
 If submission graded successfully:
 
 - challenge_client_name
-- grading_status  (graded)
+- grading_status (graded)
 - score
 - score_secondary (optional)
+- comment (optional)
 - media_large (optional)
 - media_thumbnail (optional)
 - media_content_type (optional)
