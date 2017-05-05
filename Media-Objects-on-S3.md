@@ -9,3 +9,7 @@ These are written to the crowdAI S3 bucket by the **crowdAI Broker** and then th
 
 The directory structure in S3 is:
 
+- audio
+- video
+- image
+
