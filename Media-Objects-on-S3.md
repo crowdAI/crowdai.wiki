@@ -1,3 +1,10 @@
+### IAM Account
+
+Two IAM users have been set up for access:
+
+- crowdai-broker-stg
+- crowdai-broker-prd
+
 ### Media objects 
 
 Media objects are images, video or audio produced by the **crowdAI Broker** and which are produced in two forms:
