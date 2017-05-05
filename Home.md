@@ -3,6 +3,8 @@
 [[ Configuring Challenges ]]   
 [[ Grading ]]  
 [[ crowdAI Broker Grading ]]   
+[[ Media Objects on S3 ]]    
+
 
 ## Rails Development
 
