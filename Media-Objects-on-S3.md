@@ -13,3 +13,4 @@ The directory structure in S3 is:
 - video
 - image
 
+The two files (thumb and large) are written with a unique key, prepended by 'large' or 'thumb'.
