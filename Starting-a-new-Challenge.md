@@ -24,12 +24,14 @@ Within the **crowdAI Webapp** the following parameters required for grading are 
     'challenges' : {
         'GeccoOptimizationChallenge2017': {
             "class": GeccoOptimizationChallenge2017,
-            "TIMEOUT_EXECUTION" : 20
+            "TIMEOUT_EXECUTION" : 20,
+            "secondary_score: false"
         },
         'OpenSNPChallenge': {
             "class": OpenSNPChallenge,
-            "TIMEOUT_EXECUTION" : 20
-        },
+            "TIMEOUT_EXECUTION" : 20,
+            "secondary_score: true"
+        }
     }
 ```
 
