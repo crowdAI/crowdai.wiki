@@ -86,17 +86,20 @@ The broker will coordinate all work for crowdAI, and perform the following funct
 - Monitor processes on the  **crowdAI Grader** and **crowdAI Execution Server** and serve an API endpoint with process statuses for presentation on the **crowdAI Webapp** dashboard.
 - Accept submitted code and post to Github to a private repo, with a user's permission at the per submission level. At the end of the challenge the repo will be made public.
 
+
 ### crowdAI Grading Server
 
-This is a remote server running grading code. This section needs development.
-
-### crowdAI Execution Server
+https://github.com/spMohanty/GeccoOptimizationChallenge2017_job_factory
 
 This is an optional server where a participant's code is executed. This could be to provide larger resources to the participants and thereby level the playing field, or could also be used to protect private data.
 
 For the Stanford challenge, this was a modified OpenSim environment.
 
 Source code for server builds will be added to Github, where appropriate.
+
+The **crowdAI grading server** could be a fleet of servers. There will also be one instance with Redis running, where the work is accepted from the **crowdAI Broker**. This queue is then polled by the worker processes and the grading work completed.
+
+Then the results it posted back to the Redis queue.
 
 ### crowdAI Client
 
