@@ -2,7 +2,7 @@
 
 crowdAI uses a flexible, distributed grading architecture. For each challenge, crowdAI participants download a Python client, develop their answer using this client and then submit it.
 
-A submission client will be published on [PyPI](https://pypi.python.org/pypi) as a Python **pip** package. It will be possibly to include this directly into the challenge code, or it could also be a standalone step in a submission pipeline. Future versions will target other languages and frameworks.
+A submission client will be published on [PyPI](https://pypi.python.org/pypi) as a Python **pip** package. It will be possible to include this directly into the challenge code, or it could also be a standalone step in a submission pipeline. Future versions will target other languages and frameworks.
 
 As part of the crowdAI open source philosophy, all of the grader code will be eventually open sourced and housed in this crowdAI Github organisation. 
 
