@@ -1,4 +1,12 @@
-## crowdAI Application
+## Starting a New Challenge
+
+[[ Starting a new Challenge ]]
+
+## Monitoring a Challenge
+
+TBD
+
+Proposal was to expose monitoring data back to the crowdAI Webapp.
 
 [[ Configuring Challenges ]]   
 [[ Grading ]]  
