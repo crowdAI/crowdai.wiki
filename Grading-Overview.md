@@ -30,6 +30,6 @@ At a high level there are two types of challenge:
 
 ## Post Challenge
 
-After a challenge has closed, crowdAI continues to accepts submissions for most challenges, so effectively all challenges are continuously running. The grading strategy needs to support all previous challenges as well as future challenges. The ability to accept challenges is controlled by the challenge configuration.
+After a challenge has closed, crowdAI continues to accepts submissions for most challenges, so effectively all challenges are continuously running. The ability to accept challenges is controlled by the challenge configuration.
 
 Participant code will also be captured and stored in a GitHub Repo, which will be made public at the end of the challenge. 
