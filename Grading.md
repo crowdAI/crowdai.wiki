@@ -48,6 +48,8 @@ Requirements of individual challenges are sometimes incompatible with previous c
 
 After a challenge has closed, crowdAI continues to accepts submissions for most challenges, so effectively all challenges are continuously running. The grading strategy needs to support all previous challenges as well as future challenges.
 
+
+
 ## Architecture Components 
 
 See the **Architecture diagram**, below. The following components will make up the new crowdAI systems architecture. Some components may be easily replaced, and this will be noted.
@@ -105,6 +107,10 @@ Optionally the participant can fork the subrepo to their own Github account via 
 Participants can indicate if they wish their submitted code to the published on Github. This can be indicated at the time of submission or anytime from the Leaderboard. 
 
 All code is published under a **MIT licence**, and participants will be presented with a agreement dialog, either in the **crowdAI Client** or via a web page on the leaderboard. Details of agreements (time & date, IP) will be retained within the **crowdAI Webapp**.
+
+## Starting a New Challenge
+
+[[ Starting a new Challenge ]]
 
 
 ## Implementation Activities
