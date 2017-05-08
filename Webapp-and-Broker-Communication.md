@@ -1,6 +1,15 @@
 ## Overview
 
-crowdAI can use a custom OpenSim environment for grading. The Challenge is marked as **external** in the challenge configuration.
+The **crowdAI Broker** is the only component which communicates directly with the **crowdAI Webapp**. There are three API endpoints:
+
+- Read Challenge Configuration
+- Authenticate Participant
+- Submit entry
+
+## Authentication
+
+An API key has been assigned to the Broker, and it is stored as an environment variable in the application.yml file of the **crowdAI Webapp** as **CROWDAI_API_KEY**. This key is passed with every API call in the header as authorization.
+
 
 ## API Keys
 
