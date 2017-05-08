@@ -6,6 +6,8 @@ Within the **crowdAI Webapp** the Organization and it's users are configured via
 
 ### Step 2 : Challenge Configuration  
 
+The challenge description pages are completed in the crowdAI Webapp by the organizer.
+
 Within the **crowdAI Webapp** the following parameters required for grading are set:
 
 - Challenge Identifier (slug)
@@ -19,39 +21,23 @@ Within the **crowdAI Webapp** the following parameters required for grading are 
 
 [[ Example JSON Response ]]   
 
+### Step 3 : Build the Grader
 
+Example code is forked into a (public?) repo, and modified for the specific challenge. This code will be used to build the grading server. The challenge API Key is stored in a secrets.py file on this server.
 
+The IP / hostname of the grading server has been configured in step 2, and the **Broker** will only consider this configuration.
 
-### Grader
+### Step 4 : Update the Broker
 
-This determines which grading algorithm is applied to the challenge. It may also be manual in which case the grades and entered manually from the leaderboard view. 
+(Mohanty to complete)
 
-### Answer File
+### Step 5 : Update the Client
 
-For some challenges the submission will be compared to a known answer file. The grading algorithm will be chosen from a list. 
+The Python client library is modified for each challenge. The **BaseChallenge** class is subclassed into a project specific class. If the standard **evaluate** and **submit** functions only are required, no changes may be required here but we still need to subclass.
 
-### Regrade Button
+The name of the subclass is stored in the Rails app (step 2).
 
-Pressing this button will re-run the grading for all received submissions.  This might be executed if the answer file was changed or the Grading Factor changed.
- 
+### Step 6 : Launch the Challenge
 
-### Grading Factor
-
-A grading factor less than 1.0 indicates that only a part of the submitted answer will be graded. This is for both grading performance reasons and to prevent participants from overfitting their submissions. 
-
-At the end of the challenge the grading factor is manually set to 1.0, at which time all submissions will be re-graded using the Regrade button.
-
-### Perpetual Challenge
-
-If a challenge is marked ongoing, submissions can be made after the end of the challenge. In this case there is a leaderboard with two tabs, with one tab indicating post-challenge submissions.
-
-### Primary and Secondary Scores
-
-A challenge will have one scoring dimensions and optionally a second. This is configured using the scoring configuration fields:
-
-- Primary Score Title
-- Primary Score Order
-- Secondary Score Title
-- Secondary Score Order 
-
+The challenge is switched to 'running' and promoted.
 
