@@ -12,6 +12,7 @@ The broker will coordinate all work for crowdAI, and perform the following funct
 - Send submissions to the **crowdAI Grader** 
 - Post grades to the **crowdAI Webapp** on the leaderboard
 - Accept submitted code and post to Github to a private repo, with a user's permission at the per submission level. At the end of the challenge the repo will be made public.
+- Communicate submission results back to the client
 
 
 [[ Webapp and Broker Communication ]]    
