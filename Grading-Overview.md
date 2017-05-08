@@ -1,15 +1,8 @@
-## Grading
-
-
-
-
 ## Strategy
 
-To support the BBP challenge, openSNP and to harmonise the various grading mechanisms, a new unified grading architecture has been designed. crowdAI participants will download a Python client, develop their answer using this client and submit directly to crowdAI.
+crowdAI uses a flexible, distributed grading architecture. For each challenge, crowdAI participants download a Python client, develop their answer using this client and then submit it.
 
 A submission client will be published on [PyPI](https://pypi.python.org/pypi) as a Python **pip** package. It will be possibly to include this directly into the challenge code, or it could also be a standalone step in a submission pipeline. Future versions will target other languages and frameworks.
-
-This will be implemented as soon as possible against v1 of crowdAI, with the v2 designs being adjusted as necessary.
 
 As part of the crowdAI open source philosophy, all of the grader code will be eventually open sourced and housed in this crowdAI Github organisation. 
 
@@ -27,23 +20,16 @@ As part of the crowdAI open source philosophy, all of the grader code will be ev
 - Infrastructure configuration of a challenge will be specified from a single control panel within the **crowdAI Webapp**.
 - Execution environment for the upcoming **crowdAI Dojo**.
 
-## Existing processes
-
-Each challenge has had their own grading method, and the configuration on the Challenge grading page has been changed for every challenge. Code on external servers has also been developed for the launch of each challenge. The new solution will address these issues.
+## Challenge Types
 
 At a high level there are two types of challenge:
 
 - User submits a file which is compared against a known answer file on the Scipy Server (PlantVillage, Dark Skies, Ant Challenge)
 - User executes their code in a client on their own machine to a grading server, which then posts the results of the attempt as well as media objects (video only to date) to crowdAI (Learning how to walk, BBP). The results are then displayed on the leaderboard. 
 
-## Issues with the current architecture
 
-Each challenge has required (usually last minute) changes to:
+## Post Challenge
 
-- External graders
-- Back-end crowdAI code, eg: API endpoints
-- Front-end code, especially the Leaderboard
+After a challenge has closed, crowdAI continues to accepts submissions for most challenges, so effectively all challenges are continuously running. The grading strategy needs to support all previous challenges as well as future challenges. The ability to accept challenges is controlled by the challenge configuration.
 
-Requirements of individual challenges are sometimes incompatible with previous challenges.
-
-After a challenge has closed, crowdAI continues to accepts submissions for most challenges, so effectively all challenges are continuously running. The grading strategy needs to support all previous challenges as well as future challenges.
+Participant code will also be captured and stored in a GitHub Repo, which will be made public at the end of the challenge. 
