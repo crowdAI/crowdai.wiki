@@ -139,3 +139,5 @@ All code is published under a **MIT licence**, and participants will be presente
 - Design and build a management dashboard
 - Develop grading and execution server build code using Chef or Fabric and publish on Github
 - Support submissions for past challenges
+
+[[ Archived documents ]]  
