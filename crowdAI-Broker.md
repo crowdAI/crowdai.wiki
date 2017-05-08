@@ -19,4 +19,16 @@ The broker will coordinate all work for crowdAI, and perform the following funct
 
 [handle_authenticate](https://github.com/spMohanty/crowdai-grading-server/blob/master/run.py#L23)
 
-[[ Webapp and Broker Communication ]]    
+#### Accept Submissions from Clients
+
+[execute_function](https://github.com/spMohanty/crowdai-grading-server/blob/master/run.py#L101)
+
+#### Validate the API Key and Challenge Identifier
+
+The client API key and Challenge Identifier are validated via and API call to the Rails Webapp. 
+
+### Component Communication
+
+The communication between the **crowdAI Broker**, the client the **crowdAI Grading Server** is handled using **socket.io**, and is documented in the respective repos.
+
+The **Broker** communicates with the **Webapp** using API calls. [[ Webapp and Broker Communication ]]    
