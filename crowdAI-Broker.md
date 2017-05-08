@@ -6,6 +6,7 @@ This is a queuing and coordination system between the other nodes. It runs on a 
 
 The broker will coordinate all work for crowdAI, and perform the following functions:
 
+- Retrieve Challenge configuration from the Rails Webapp
 - Accept Authentication from client
 - Accept submissions from clients 
 - Validate the participant API key and Challenge Identifier
@@ -15,6 +16,12 @@ The broker will coordinate all work for crowdAI, and perform the following funct
 - Accept submitted code and post to Github to a private repo, with a user's permission at the per submission level. At the end of the challenge the repo will be made public.
 - Communicate submission results back to the client
 - Provide grading progress visual to the client 
+
+#### Challenge Configuration
+
+[config_loader](https://github.com/spMohanty/crowdai-grading-server/blob/master/utils.py#L21)
+
+This will be replaced by the **Read Challenge Configuration** endpoint.
 
 #### Accept Authentication from Clients  
 
@@ -27,6 +34,14 @@ The broker will coordinate all work for crowdAI, and perform the following funct
 #### Validate the API Key and Challenge Identifier
 
 The client API key and Challenge Identifier are validated via and API call to the Rails Webapp. 
+
+#### Provide a session token to the client
+
+[handle_authenticate](https://github.com/spMohanty/crowdai-grading-server/blob/master/run.py#L23)
+
+#### Send submissions to the Grader  
+
+
 
 ### Component Communication
 
