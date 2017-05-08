@@ -108,9 +108,7 @@ Participants can indicate if they wish their submitted code to the published on 
 
 All code is published under a **MIT licence**, and participants will be presented with a agreement dialog, either in the **crowdAI Client** or via a web page on the leaderboard. Details of agreements (time & date, IP) will be retained within the **crowdAI Webapp**.
 
-## Starting a New Challenge
 
-[[ Starting a new Challenge ]]
 
 
 ## Implementation Activities
