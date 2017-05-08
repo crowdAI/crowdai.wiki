@@ -2,6 +2,18 @@
 
 [[ Grading Overview ]]  
 
+## Application Components
+
+[[ crowdAI Webapp ]]
+
+[[ crowdAI Broker ]]  
+
+[[ S3 Buckets ]]  
+
+[[ Grading Servers ]]
+
+[[ GitHub Code ]]  
+
 ## Starting a New Challenge
 
 [[ Starting a new Challenge ]]
