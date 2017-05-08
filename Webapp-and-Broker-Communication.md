@@ -87,3 +87,49 @@ Any of the original submission fields can be updated, using a PATCH. The same bo
 
 **PATCH /api/external_graders**
 
+### API Responses
+
+```
+Api::ExternalGradersController
+  GET /api/external_graders/:api_key : validate user API key
+    with valid key
+      should respond with numeric status code 200
+      should eq "{\"message\":\"Developer API key is valid\"}"
+    with invalid key
+      should respond with numeric status code 404
+      should eq "{\"message\":\"No participant could be found for this API key\"}"
+    with missing key
+      should respond with numeric status code 404
+  POST /api/external_graders/ : create submission
+    with valid attributes
+      should respond with numeric status code 202
+      should eq "Participant Example_name_10 scored"
+      should be a kind of Integer
+    with invalid developer API key
+      should respond with numeric status code 400
+      should eq "The API key did not match any participant record."
+      should be nil
+    with invalid host API key
+      should respond with numeric status code 401
+    with invalid Challenge Client Name
+      should respond with numeric status code 400
+      should eq "The Challenge Client Name string did not match any challenge."
+      should be nil
+    with invalid grading status
+      should respond with numeric status code 400
+      should eq "The Challenge Client Name string did not match any challenge."
+      should be nil
+    participant has made their daily limit of submissions
+      should respond with numeric status code 400
+      should eq "The participant has no submission slots remaining for today."
+      should be nil
+  GET /api/external_graders/challenge_config : retrieve challenge configuration
+    with valid challenge_client_name
+      should respond with numeric status code 200
+      should eq "Configuration for test"
+      should eq "test"
+    with valid challenge_client_name
+      should respond with numeric status code 400
+      should eq "The Challenge Client Name string did not match any challenge."
+      should be nil
+```
