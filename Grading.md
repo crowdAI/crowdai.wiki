@@ -1,8 +1,6 @@
 ## Grading
 
-[[ OpenSim ]]  
-[[ ffmpeg ]]   
-[[ Grading Methods ]]   
+
 
 
 ## Strategy
