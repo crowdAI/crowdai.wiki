@@ -78,3 +78,4 @@ Any of the original submission fields can be updated, using a PATCH. The same bo
 
 **PATCH /api/external_graders**
 
+/api/external_graders/:id
