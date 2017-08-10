@@ -32,3 +32,9 @@ crowdAI uses the ```friendly_id``` gem extensively, and if this is set up with f
 ```ruby
   friendly_id :challenge, use: [:slugged, :finders]
 ```
+
+#### Reskinning
+
+- https://gist.github.com/bigfive/6017435
+- https://github.com/rstgroup/active_skin
+- https://github.com/cle61/arctic_admin
