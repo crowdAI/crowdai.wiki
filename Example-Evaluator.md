@@ -1,5 +1,5 @@
 An example Evaluator looks like : 
-```
+```python
 import pandas as pd
 class ExampleEvaluator:
   def __init__(self, answer_file_path):
@@ -24,7 +24,7 @@ class ExampleEvaluator:
 ```
 
 and you should be able to use it like :
-```
+```python
 evaluator = ExampleEvaluator("path_to_your_answer_file")
 result = evaluator._evaluate("path_to_sample_prediction_file")
 print(result)
