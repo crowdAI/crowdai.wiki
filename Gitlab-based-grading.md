@@ -1,0 +1,32 @@
+# Gitlab based grading
+
+Steps :
+
+* User creates a repository on [https://gitlab.crowdai.org](https://gitlab.crowdai.org)
+* The repository should be [Binder](http://mybinder.readthedocs.io/en/latest/) compatible
+* The name of the repository should match the crowdAI `challenge_id`
+* The repository should have `crowdai.json` file with the following structure
+```javascript
+{
+   "challenge_id":"<crowdai_challenge_id>",
+   "authors":[
+      "user_id_1",
+      "user_id_2"
+   ],
+   "description":"optional description"
+}
+```
+
+**Note** : The `authors` field is optional. In the absence of the `authors` field, it will be populated with the `user_id` of the user from [https://gitlab.crowdai.org](https://gitlab.crowdai.org).   
+**Note** : In the case that some of the user_ids are invalid, then they will be ignored.   
+
+* User(s) make a submission by pushing a tag.
+* A [Gitlab System Hook](https://gitlab.crowdai.org/help/system_hooks/system_hooks) makes a POST request with relevant parameters to an API service.
+* The API Service announces the "submission" to [crowdai.org][crowdai.org] rails app.
+* If the User has already exceeded his quota for the time-window, then the job is marked as `failed`, and **WILL NOT** be processed automatically again.
+* The API Service pushes then job into a challenge-specific(namespaced) job_queue
+* One worker pick up the job
+* The worker uses [repo2docker](http://github.com/crowdAI/repo2docker/) to convert the repository into a docker image
+* The worker orchestrates the docker image based on the challenge specific orchestration rules
+* The orchestrator has necessary Access Keys to enable it to update progress/failure/success of the orchestration to the [crowdai.org][crowdai.org] rails app.
+
