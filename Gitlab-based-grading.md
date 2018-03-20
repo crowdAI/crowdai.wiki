@@ -19,6 +19,7 @@ Steps :
 
 **Note** : The `authors` field is optional. In the absence of the `authors` field, it will be populated with the `user_id` of the user from [https://gitlab.crowdai.org](https://gitlab.crowdai.org).   
 **Note** : In the case that some of the user_ids are invalid, then they will be ignored.   
+**Note** : The user can include any other arbitrary keys to the JSON file for their own book keeping
 
 * User(s) make a submission by pushing a tag.
 * A [Gitlab System Hook](https://gitlab.crowdai.org/help/system_hooks/system_hooks) makes a POST request with relevant parameters to an API service.
