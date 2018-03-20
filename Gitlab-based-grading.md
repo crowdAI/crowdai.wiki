@@ -31,3 +31,7 @@ Steps :
 * The worker orchestrates the docker image based on the challenge specific orchestration rules
 * The orchestrator has necessary Access Keys to enable it to update progress/failure/success of the orchestration to the [crowdai.org][crowdai.org] rails app.
 
+
+## Design Decisions
+- While we strongly considered using Gitlab CI for the initial orchestration, we moved away from it, as it is way too verbose for us to use in a meaningful sense, especially in a challenge context. Where potentially participants could exploit the verbose outputs to figure out challenge specific secrets.
+- Plus, Gitlab CI provides us with wayy too much features which are very redundant for our use case.
