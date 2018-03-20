@@ -35,3 +35,9 @@ Steps :
 ## Design Decisions
 - While we strongly considered using Gitlab CI for the initial orchestration, we moved away from it, as it is way too verbose for us to use in a meaningful sense, especially in a challenge context. Where potentially participants could exploit the verbose outputs to figure out challenge specific secrets.
 - Plus, Gitlab CI provides us with wayy too much features which are very redundant for our use case.
+
+
+## Other Considerations
+
+- Reproducibility is our prime motivating force. We want **all** submissions to be reproducible. While `repo2docker` based approaches are a good step in that direction, it still has no control over packages breaking, dependencies vanishing, etc, especially when trying to reproduce a submission after a long period of time. Hence, what we will do is, for every submission, when we build an image, we store it in a private docker registry for future access. Because of resource contraints we will not provide public access to the same, but over time, resource permitting we can make it available. This step guarantees exact reproducibility for every single. 
+**Note** : If we go ahead with this decision, then the storage prices for S3 can rack up pretty fast if we are not careful about it. 
