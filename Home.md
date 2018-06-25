@@ -1,1 +1,1 @@
-crowdAI documentation has moved to https://www.crowdai.org/documentation.html
+crowdAI documentation has moved to https://github.com/crowdAI/crowdai/blob/master/doc/documentation.md
