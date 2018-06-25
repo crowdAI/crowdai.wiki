@@ -1,3 +1,0 @@
-[[ OpenSim ]]  
-[[ ffmpeg ]]   
-[[ Grading Methods ]]   
